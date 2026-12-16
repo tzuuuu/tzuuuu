@@ -112,6 +112,17 @@ can actually use.
 
 ---
 
+<!-- github-repositories:start -->
+## Selected Projects
+
+[16 public repositories](https://github.com/tzuuuu?tab=repositories)
+
+- [Robot Learning from Evaluation Feedback](https://github.com/tzuuuu/physical-ai26-course-project) — Simulate robotic pick-and-place tasks in Isaac Lab and train and evaluate imitation learning policies with LeRobot.
+- [NCCU HR Audit](https://github.com/tzuuuu/nccu-hr-audit) — A PySide6 desktop app that compares personnel records across sources, flags discrepancies, and exports results to Excel.
+
+---
+<!-- github-repositories:end -->
+
 ## 📫 Let's Connect
 
 <p>
